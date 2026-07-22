@@ -1,0 +1,12 @@
+dotenv
+sqlalchemy
+fastapi
+uvicorn
+"passlib[bcrypt]"
+"python-jose[cryptography]"
+python-multipart
+bcrypt==3.2.2
+web3
+
+
+0xDf124B4545f24Dcb5dD2e0fC634F03c5c359CC38
